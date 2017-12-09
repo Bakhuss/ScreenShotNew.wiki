@@ -1,1 +1,1 @@
-![View](https://cloud.mail.ru/home/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/ScreenShot/Image/ScreenShot_view.jpg)
+![screenshot_view](https://user-images.githubusercontent.com/26726294/33796634-c524ecae-dd09-11e7-8e71-aae8b02d43f5.jpg)
